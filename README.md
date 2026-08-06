@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi there, I'm Meklit Tadele 👋
 
-<!--
-**meklit-tadele/meklit-tadele** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I am an Accounting & Finance graduate and a Software Engineering student with a passion for building technology solutions that improve businesses and financial systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My goal is to combine finance and software engineering to develop practical, efficient, and innovative solutions in areas such as FinTech, business automation, and software development.
+
+---
+
+## 🌱 Currently Learning
+
+- Python
+- HTML & CSS
+- JavaScript
+- SQL
+- Git & GitHub
+- Software Engineering
+
+---
+
+## 💻 Technical Skills
+
+- Python
+- Object-Oriented Programming
+- Database Fundamentals
+- Data Structures & Algorithms
+- Networking Fundamentals
+- HTML & CSS (Learning)
+
+---
+
+## 📈 Finance Skills
+
+- Accounting
+- Financial Analysis
+- Financial Record Management
+- Microsoft Excel
+- Business Operations
+
+---
+
+## 🎯 Career Goals
+
+- Become a Software Engineer
+- Build FinTech applications
+- Develop business software
+- Work remotely with global teams
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: *(add your LinkedIn URL here)*
+- Email: *(your professional email)*
+
+---
+
+> *"Learning every day. Building solutions that bridge finance and technology."*
