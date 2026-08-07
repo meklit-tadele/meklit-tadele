@@ -48,7 +48,7 @@ My goal is to combine finance and software engineering to develop practical, eff
 
 ## 📫 Connect with Me
 
-- LinkedIn: https://www.linkedin.com/in/meklit-tadele-wariyo-1a967020a?
+- LinkedIn: https://www.linkedin.com/in/meklit-tadele-wariyo-1a967020a/
 - Email: mekitadele39@gmail.com 
 
 ---
