@@ -10,12 +10,9 @@ My goal is to combine finance and software engineering to develop practical, eff
 
 ## 🌱 Currently Learning
 
-- Python
 - HTML & CSS
 - JavaScript
-- SQL
-- Git & GitHub
-- Software Engineering
+- Software Engineering 
 
 ---
 
@@ -51,7 +48,7 @@ My goal is to combine finance and software engineering to develop practical, eff
 
 ## 📫 Connect with Me
 
-- LinkedIn: https://www.linkedin.com/in/meklit-tadele-wariyo-1a967020a?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- LinkedIn: https://www.linkedin.com/in/meklit-tadele-wariyo-1a967020a?
 - Email: mekitadele39@gmail.com 
 
 ---
