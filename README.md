@@ -49,7 +49,7 @@ I'm currently learning, experimenting with different technologies, and turning i
 
 ## 🚀 My Projects
 
-### 1. CVCraft — AI-Powered Resume Builder
+### 1. CVCraft AI-Powered Resume Builder
 
 **Status:** Completed
 
@@ -63,7 +63,7 @@ A web application designed to help users create and improve professional resumes
 
 **Technologies:** React, TypeScript, Tailwind CSS, Google Gemini API.
 
-### 2. Lunara — Productivity Planner
+### 2. Lunara Productivity Planner
 
 **Status:** Ongoing
 
@@ -78,7 +78,7 @@ A productivity application designed to help students, creators, and professional
 
 **Technologies:** React, Tailwind CSS, Firebase.
 
-### 3. Billwise Invoice — Invoicing & Payment Management
+### 3. Billwise Invoice Invoicing & Payment Management
 
 **Status:** Ongoing
 
